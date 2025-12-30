@@ -1,0 +1,28 @@
+{
+	"UNAUTHORIZE": {
+		"ERROR": "Ошибка авторизации",
+		"MESSAGE": {
+			"DEFAULT": "Ошибка авторизации",
+			"INCORRECT": "Неверный логин или пароль"
+		}
+	},
+	"FORBIDDEN": {
+		"ERROR": "Нет доступа",
+		"MESSAGE": {
+			"DEFAULT": "Отсутствует доступ к ресурсу"
+		}
+	},
+	"BAD_REQUEST": {
+		"ERROR": "Ошибка данных",
+		"MESSAGE": {
+			"DEFAULT": "Ошибка данных",
+			"UPDATE": "Ошибка при обновлении данных"
+		}
+	},
+	"SERVICE_UNAVAILABLE": {
+		"ERROR": "Сервис недоступен",
+		"MESSAGE": {
+			"DEFAULT": "Внешний сервис недоступен"
+		}
+	}
+}
